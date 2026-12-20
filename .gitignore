@@ -18,3 +18,27 @@ __pycache__/
 # test
 test.py
 .exe
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Build files
+build/
+dist/
+*.spec
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
