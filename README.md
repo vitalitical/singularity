@@ -1,30 +1,30 @@
-# Tetris
+# Singularity
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Pygame](https://img.shields.io/badge/Pygame-2.6.1-green)
 
-A simple implementation of the classic Tetris game built with Python and Pygame.
+A black hole-themed 2D game built with Python and Pygame.
 
 ## Preview
 
 ![Gameplay](docs/screenshot.png)
 
-## Getting Started
+## Installation
 
-### 1. Clone the repository
+Clone the repository:
 
 ```bash
-git clone https://github.com/vitalitical/tetris.git
-cd tetris
+git clone https://github.com/vitalitical/singularity.git
+cd singularity
 ```
 
-### 2. Create a virtual environment
+Create a virtual environment:
 
 ```bash
 python3 -m venv .venv
 ```
 
-Activate the environment on macOS / Linux:
+Activate it on macOS / Linux:
 
 ```bash
 source .venv/bin/activate
@@ -36,13 +36,13 @@ Or on Windows:
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 3. Install dependencies
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the game
+## Run the game
 
 ```bash
 python src/main.py
@@ -53,7 +53,7 @@ python src/main.py
 - `src/` — Game source code
 - `assets/` — Game assets
 - `docs/` — Documentation and screenshots
-- `requirements.txt` — Python dependencies
+- `requirements.txt` — Project dependencies
 
 ## Built With
 
